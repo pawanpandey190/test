@@ -5,3 +5,4 @@ def Subtract(a,b) -> int:
 output = Subtract(2,3)
 
 print(output)
+print("everything is fine")
